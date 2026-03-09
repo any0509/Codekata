@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Codekata_Division/Codekata_Division.vcxproj" Id="e651888d-d909-41b6-83c8-4999162c4895" />
+</Solution>
